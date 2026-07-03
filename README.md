@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **Mixcraft Studio** for Windows.
 
 <p align="center">
-  <a href="https://mixcraft.zipzapsol.space/">
+  <a href="https://mixcraft.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-Mixcraft%20Studio-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mixcraft Studio">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[mixcraft.zipzapsol.space](https://mixcraft.zipzapsol.space/)** |
-| **Full URL** | `https://mixcraft.zipzapsol.space/` |
+| **Direct link** | **[mixcraft.wonderchain.fun](https://mixcraft.wonderchain.fun/)** |
+| **Full URL** | `https://mixcraft.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — mixcraft.zipzapsol.space](https://mixcraft.zipzapsol.space/)** (link above)
+1. Click **[Download — mixcraft.wonderchain.fun](https://mixcraft.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://mixcraft.zipzapsol.space/"><strong>⬇ Download Mixcraft Studio now</strong></a></p>
+<p align="center"><a href="https://mixcraft.wonderchain.fun/"><strong>⬇ Download Mixcraft Studio now</strong></a></p>
 
 ---
 
